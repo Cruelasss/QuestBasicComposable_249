@@ -110,7 +110,11 @@ fun TataLetakRowColumn(modifier: Modifier) {
 fun TataLetakBoxColumnRow(modifier: Modifier) {
     val gambar = painterResource(id = R.drawable.notasibalok)
     Column {
+        Column(
+            horizontalArrangement = Arrangement.SpaceEvenly
+        ) {
 
+            }
         }
 
 
