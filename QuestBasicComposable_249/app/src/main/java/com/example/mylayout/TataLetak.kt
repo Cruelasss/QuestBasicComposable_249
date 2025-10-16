@@ -147,6 +147,11 @@ fun TataLetakBoxColumnRow(modifier: Modifier) {
             contentDescription = null,
             contentScale = ContentScale.Fit
         )
+        Text(
+            text = "My Music",
+
+            modifier = Modifier.align(Alignment.Center)
+        )
 
     }
 }
